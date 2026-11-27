@@ -1,0 +1,43 @@
+{
+  "chainId": 61127,
+  "deploy": {
+    "executionBudgetPerRound": "788520000000000",
+    "leaderTimeunitsAllocation": "100",
+    "rotationsPerRound": "0",
+    "totalMessageFees": "0",
+    "validatorTimeunitsAllocation": "200"
+  },
+  "measuredAt": "2026-11-27T03:10:00Z",
+  "methods": {
+    "close_candidate": {
+      "executionBudgetPerRound": "0",
+      "leaderTimeunitsAllocation": "0",
+      "rotationsPerRound": "0",
+      "totalMessageFees": "0",
+      "validatorTimeunitsAllocation": "0"
+    },
+    "register_candidate": {
+      "executionBudgetPerRound": "0",
+      "leaderTimeunitsAllocation": "0",
+      "rotationsPerRound": "0",
+      "totalMessageFees": "0",
+      "validatorTimeunitsAllocation": "0"
+    },
+    "screen": {
+      "executionBudgetPerRound": "0",
+      "leaderTimeunitsAllocation": "0",
+      "rotationsPerRound": "0",
+      "totalMessageFees": "0",
+      "validatorTimeunitsAllocation": "0"
+    },
+    "withdraw_candidate": {
+      "executionBudgetPerRound": "0",
+      "leaderTimeunitsAllocation": "0",
+      "rotationsPerRound": "0",
+      "totalMessageFees": "0",
+      "validatorTimeunitsAllocation": "0"
+    }
+  },
+  "network": "localnet",
+  "version": 1
+}
